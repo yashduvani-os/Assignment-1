@@ -1,0 +1,82 @@
+* Program 1 :- Takes two numbers as input from the user.
+
+num1 = int (input("Enter the number"))
+Enter the number10
+num2 = int (input("Enter the number"))
+Enter the number20
+
+print("first number", num1)
+first number 10
+print("second number", num2)
+second number 20
+
+output :- 
+
+"Enter the first number = 10"
+"Enter the second number = 10"
+
+
+* program 2 :-  Performs the basic mathematical operations on these two numbers:
+o	Addition
+o	Subtraction
+o	Multiplication
+o	Division
+
+num1 = float(input("Enter the number: "))
+Enter the number: 20
+
+num2 = float (input ("Enter the number: "))
+Enter the number: 40
+
+print("Addition:", num1 + num2)
+Addition: 60.0
+print("Subtraction", num1 - num2)
+Subtraction -20.0
+print("Multiplication", num1 * num2)
+Multiplication 800.0
+
+if num2 !=0:
+    print("Division:", num1/num2)
+
+    
+Division: 0.5
+
+
+
+
+* output :- 
+
+Addition: 15.0
+Subtraction: 5.0
+Multiplication: 50.0
+Division: 2.0
+
+
+
+
+* Task 2 :- 
+
+1.  Takes a user's first name and last name as input.
+2.  Concatenates the first name and last name into a full name.
+3.  Prints a personalized greeting message using the full name.
+
+
+first name = input("Enter your first name: ")
+last name = input("Enter your last name: ")
+
+full name = first name + " " + last name
+
+# Print personalized greeting
+print("Hello", full name + "! Welcome.")
+
+
+* output :- 
+
+
+Enter your first name: Yash
+Enter your last name: Duvani
+Hello Yash Duvani! Welcome.
+
+
+
+
